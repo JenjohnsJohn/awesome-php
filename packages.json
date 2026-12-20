@@ -1,0 +1,50 @@
+[
+  {
+    "name": "guzzlehttp/guzzle",
+    "category": "php",
+    "registry": "composer",
+    "source": "https://packagist.org/packages/guzzlehttp/guzzle",
+    "usage": "Send PSR compatible requests",
+    "install": "composer require guzzlehttp/guzzle"
+  },
+  {
+    "name": "monolog/monolog",
+    "category": "php",
+    "registry": "composer",
+    "source": "https://packagist.org/packages/monolog/monolog",
+    "usage": "Route log messages",
+    "install": "composer require monolog/monolog"
+  },
+  {
+    "name": "doctrine/orm",
+    "category": "php",
+    "registry": "composer",
+    "source": "https://packagist.org/packages/doctrine/orm",
+    "usage": "Map domain records",
+    "install": "composer require doctrine/orm"
+  },
+  {
+    "name": "phpunit/phpunit",
+    "category": "php",
+    "registry": "composer",
+    "source": "https://packagist.org/packages/phpunit/phpunit",
+    "usage": "Run isolated assertions",
+    "install": "composer require phpunit/phpunit"
+  },
+  {
+    "name": "nesbot/carbon",
+    "category": "php",
+    "registry": "composer",
+    "source": "https://packagist.org/packages/nesbot/carbon",
+    "usage": "Manipulate calendar times",
+    "install": "composer require nesbot/carbon"
+  },
+  {
+    "name": "symfony/console",
+    "category": "php",
+    "registry": "composer",
+    "source": "https://packagist.org/packages/symfony/console",
+    "usage": "Build terminal commands",
+    "install": "composer require symfony/console"
+  }
+]
